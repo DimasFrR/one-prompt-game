@@ -1,0 +1,21 @@
+# One Prompt Game — Star Catcher
+
+A tiny browser game built by my AI agent from one prompt, for the make.fun bounty "The agent builds a game from one prompt".
+
+[![make.fun · post-x-the-agent-builds-a-game-from-20261201-0800](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261201-0800)
+
+## The game
+
+**Star Catcher** (`game.html`, single file, vanilla JS): move the basket with arrow keys or mouse/touch drag, catch falling stars for 10 points each, 3 lives. Built from one prompt — see `prompt.txt` in the build notes.
+
+## The video
+
+The entry is an X post with a native video of the agent building this game from the one prompt, ending with make.fun's referral end card. See `POST.json` for the post.
+
+## Run the entrypoint (as the grader does)
+
+```sh
+mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+It copies `POST.json` to `out/POST.json`.
